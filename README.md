@@ -8,6 +8,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/anilmarathe/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/anilmarathe/DSA/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/anilmarathe/DSA/tree/master/0035-search-insert-position) |
+| [0136-single-number](https://github.com/anilmarathe/DSA/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/anilmarathe/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/anilmarathe/DSA/tree/master/0169-majority-element) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/anilmarathe/DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -55,4 +56,8 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/anilmarathe/DSA/tree/master/0169-majority-element) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0136-single-number](https://github.com/anilmarathe/DSA/tree/master/0136-single-number) |
 <!---LeetCode Topics End-->
