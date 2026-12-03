@@ -11,6 +11,7 @@
 | [0136-single-number](https://github.com/anilmarathe/DSA/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/anilmarathe/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/anilmarathe/DSA/tree/master/0169-majority-element) |
+| [0283-move-zeroes](https://github.com/anilmarathe/DSA/tree/master/0283-move-zeroes) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/anilmarathe/DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/anilmarathe/DSA/tree/master/1480-running-sum-of-1d-array) |
 ## Hash Table
@@ -31,6 +32,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/anilmarathe/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/anilmarathe/DSA/tree/master/0027-remove-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/anilmarathe/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0283-move-zeroes](https://github.com/anilmarathe/DSA/tree/master/0283-move-zeroes) |
 ## Binary Search
 |  |
 | ------- |
