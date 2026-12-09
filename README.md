@@ -13,6 +13,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/anilmarathe/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/anilmarathe/DSA/tree/master/0169-majority-element) |
 | [0283-move-zeroes](https://github.com/anilmarathe/DSA/tree/master/0283-move-zeroes) |
+| [0414-third-maximum-number](https://github.com/anilmarathe/DSA/tree/master/0414-third-maximum-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/anilmarathe/DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/anilmarathe/DSA/tree/master/1480-running-sum-of-1d-array) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/anilmarathe/DSA/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
@@ -54,6 +55,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/anilmarathe/DSA/tree/master/0169-majority-element) |
+| [0414-third-maximum-number](https://github.com/anilmarathe/DSA/tree/master/0414-third-maximum-number) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/anilmarathe/DSA/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 ## Counting
 |  |
