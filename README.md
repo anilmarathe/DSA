@@ -8,6 +8,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/anilmarathe/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/anilmarathe/DSA/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/anilmarathe/DSA/tree/master/0035-search-insert-position) |
+| [0088-merge-sorted-array](https://github.com/anilmarathe/DSA/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/anilmarathe/DSA/tree/master/0136-single-number) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/anilmarathe/DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/anilmarathe/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -34,6 +35,7 @@
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/anilmarathe/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/anilmarathe/DSA/tree/master/0027-remove-element) |
+| [0088-merge-sorted-array](https://github.com/anilmarathe/DSA/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/anilmarathe/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/anilmarathe/DSA/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/anilmarathe/DSA/tree/master/0344-reverse-string) |
@@ -54,6 +56,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/anilmarathe/DSA/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/anilmarathe/DSA/tree/master/0169-majority-element) |
 | [0414-third-maximum-number](https://github.com/anilmarathe/DSA/tree/master/0414-third-maximum-number) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/anilmarathe/DSA/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
