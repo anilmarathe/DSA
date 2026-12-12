@@ -14,6 +14,7 @@
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/anilmarathe/DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/anilmarathe/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/anilmarathe/DSA/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/anilmarathe/DSA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/anilmarathe/DSA/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/anilmarathe/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/anilmarathe/DSA/tree/master/0414-third-maximum-number) |
@@ -25,12 +26,14 @@
 | ------- |
 | [0001-two-sum](https://github.com/anilmarathe/DSA/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/anilmarathe/DSA/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/anilmarathe/DSA/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/anilmarathe/DSA/tree/master/0349-intersection-of-two-arrays) |
 ## Math
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/anilmarathe/DSA/tree/master/0009-palindrome-number) |
 | [0066-plus-one](https://github.com/anilmarathe/DSA/tree/master/0066-plus-one) |
+| [0268-missing-number](https://github.com/anilmarathe/DSA/tree/master/0268-missing-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/anilmarathe/DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/anilmarathe/DSA/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [2235-add-two-integers](https://github.com/anilmarathe/DSA/tree/master/2235-add-two-integers) |
@@ -50,6 +53,7 @@
 | [0035-search-insert-position](https://github.com/anilmarathe/DSA/tree/master/0035-search-insert-position) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/anilmarathe/DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/anilmarathe/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0268-missing-number](https://github.com/anilmarathe/DSA/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/anilmarathe/DSA/tree/master/0349-intersection-of-two-arrays) |
 ## Prefix Sum
 |  |
@@ -64,6 +68,7 @@
 | ------- |
 | [0088-merge-sorted-array](https://github.com/anilmarathe/DSA/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/anilmarathe/DSA/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/anilmarathe/DSA/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/anilmarathe/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/anilmarathe/DSA/tree/master/0414-third-maximum-number) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/anilmarathe/DSA/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
@@ -79,6 +84,7 @@
 |  |
 | ------- |
 | [0136-single-number](https://github.com/anilmarathe/DSA/tree/master/0136-single-number) |
+| [0268-missing-number](https://github.com/anilmarathe/DSA/tree/master/0268-missing-number) |
 ## String
 |  |
 | ------- |
