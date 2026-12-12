@@ -8,6 +8,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/anilmarathe/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/anilmarathe/DSA/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/anilmarathe/DSA/tree/master/0035-search-insert-position) |
+| [0066-plus-one](https://github.com/anilmarathe/DSA/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/anilmarathe/DSA/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/anilmarathe/DSA/tree/master/0136-single-number) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/anilmarathe/DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -29,6 +30,7 @@
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/anilmarathe/DSA/tree/master/0009-palindrome-number) |
+| [0066-plus-one](https://github.com/anilmarathe/DSA/tree/master/0066-plus-one) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/anilmarathe/DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/anilmarathe/DSA/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [2235-add-two-integers](https://github.com/anilmarathe/DSA/tree/master/2235-add-two-integers) |
