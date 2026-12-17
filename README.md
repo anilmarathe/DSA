@@ -33,6 +33,7 @@
 | ------- |
 | [0009-palindrome-number](https://github.com/anilmarathe/DSA/tree/master/0009-palindrome-number) |
 | [0066-plus-one](https://github.com/anilmarathe/DSA/tree/master/0066-plus-one) |
+| [0258-add-digits](https://github.com/anilmarathe/DSA/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/anilmarathe/DSA/tree/master/0268-missing-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/anilmarathe/DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/anilmarathe/DSA/tree/master/1523-count-odd-numbers-in-an-interval-range) |
@@ -89,4 +90,12 @@
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/anilmarathe/DSA/tree/master/0344-reverse-string) |
+## Simulation
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/anilmarathe/DSA/tree/master/0258-add-digits) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/anilmarathe/DSA/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
