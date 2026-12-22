@@ -20,6 +20,7 @@
 | [0283-move-zeroes](https://github.com/anilmarathe/DSA/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/anilmarathe/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/anilmarathe/DSA/tree/master/0414-third-maximum-number) |
+| [0560-subarray-sum-equals-k](https://github.com/anilmarathe/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/anilmarathe/DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/anilmarathe/DSA/tree/master/1480-running-sum-of-1d-array) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/anilmarathe/DSA/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
@@ -31,6 +32,7 @@
 | [0169-majority-element](https://github.com/anilmarathe/DSA/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/anilmarathe/DSA/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/anilmarathe/DSA/tree/master/0349-intersection-of-two-arrays) |
+| [0560-subarray-sum-equals-k](https://github.com/anilmarathe/DSA/tree/master/0560-subarray-sum-equals-k) |
 ## Math
 |  |
 | ------- |
@@ -64,6 +66,7 @@
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/anilmarathe/DSA/tree/master/0238-product-of-array-except-self) |
+| [0560-subarray-sum-equals-k](https://github.com/anilmarathe/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [1480-running-sum-of-1d-array](https://github.com/anilmarathe/DSA/tree/master/1480-running-sum-of-1d-array) |
 ## Divide and Conquer
 |  |
