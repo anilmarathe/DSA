@@ -22,6 +22,7 @@
 | [0414-third-maximum-number](https://github.com/anilmarathe/DSA/tree/master/0414-third-maximum-number) |
 | [0560-subarray-sum-equals-k](https://github.com/anilmarathe/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/anilmarathe/DSA/tree/master/0724-find-pivot-index) |
+| [1051-height-checker](https://github.com/anilmarathe/DSA/tree/master/1051-height-checker) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/anilmarathe/DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/anilmarathe/DSA/tree/master/1480-running-sum-of-1d-array) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/anilmarathe/DSA/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
@@ -82,6 +83,7 @@
 | [0268-missing-number](https://github.com/anilmarathe/DSA/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/anilmarathe/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/anilmarathe/DSA/tree/master/0414-third-maximum-number) |
+| [1051-height-checker](https://github.com/anilmarathe/DSA/tree/master/1051-height-checker) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/anilmarathe/DSA/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [3024-type-of-triangle](https://github.com/anilmarathe/DSA/tree/master/3024-type-of-triangle) |
 ## Counting
@@ -117,4 +119,12 @@
 |  |
 | ------- |
 | [0152-maximum-product-subarray](https://github.com/anilmarathe/DSA/tree/master/0152-maximum-product-subarray) |
+## Counting Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/anilmarathe/DSA/tree/master/1051-height-checker) |
+## Bubble Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/anilmarathe/DSA/tree/master/1051-height-checker) |
 <!---LeetCode Topics End-->
