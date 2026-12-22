@@ -11,6 +11,7 @@
 | [0066-plus-one](https://github.com/anilmarathe/DSA/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/anilmarathe/DSA/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/anilmarathe/DSA/tree/master/0136-single-number) |
+| [0152-maximum-product-subarray](https://github.com/anilmarathe/DSA/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/anilmarathe/DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/anilmarathe/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/anilmarathe/DSA/tree/master/0169-majority-element) |
@@ -107,4 +108,8 @@
 |  |
 | ------- |
 | [3024-type-of-triangle](https://github.com/anilmarathe/DSA/tree/master/3024-type-of-triangle) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0152-maximum-product-subarray](https://github.com/anilmarathe/DSA/tree/master/0152-maximum-product-subarray) |
 <!---LeetCode Topics End-->
