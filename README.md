@@ -114,6 +114,7 @@
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/anilmarathe/DSA/tree/master/0344-reverse-string) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/anilmarathe/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Simulation
 |  |
 | ------- |
@@ -142,4 +143,8 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/anilmarathe/DSA/tree/master/0011-container-with-most-water) |
+## Stack
+|  |
+| ------- |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/anilmarathe/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 <!---LeetCode Topics End-->
