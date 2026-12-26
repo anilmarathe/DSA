@@ -57,6 +57,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/anilmarathe/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/anilmarathe/DSA/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/anilmarathe/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/anilmarathe/DSA/tree/master/0027-remove-element) |
@@ -115,6 +116,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/anilmarathe/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0005-longest-palindromic-substring](https://github.com/anilmarathe/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0020-valid-parentheses](https://github.com/anilmarathe/DSA/tree/master/0020-valid-parentheses) |
 | [0344-reverse-string](https://github.com/anilmarathe/DSA/tree/master/0344-reverse-string) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/anilmarathe/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -133,6 +135,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/anilmarathe/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0152-maximum-product-subarray](https://github.com/anilmarathe/DSA/tree/master/0152-maximum-product-subarray) |
 ## Counting Sort
 |  |
@@ -159,4 +162,8 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/anilmarathe/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/anilmarathe/DSA/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
