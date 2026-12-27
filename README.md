@@ -23,6 +23,7 @@
 | [0283-move-zeroes](https://github.com/anilmarathe/DSA/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/anilmarathe/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/anilmarathe/DSA/tree/master/0414-third-maximum-number) |
+| [0485-max-consecutive-ones](https://github.com/anilmarathe/DSA/tree/master/0485-max-consecutive-ones) |
 | [0560-subarray-sum-equals-k](https://github.com/anilmarathe/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/anilmarathe/DSA/tree/master/0724-find-pivot-index) |
 | [0977-squares-of-a-sorted-array](https://github.com/anilmarathe/DSA/tree/master/0977-squares-of-a-sorted-array) |
