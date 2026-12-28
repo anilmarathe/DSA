@@ -31,6 +31,7 @@
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/anilmarathe/DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/anilmarathe/DSA/tree/master/1480-running-sum-of-1d-array) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/anilmarathe/DSA/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
+| [1920-build-array-from-permutation](https://github.com/anilmarathe/DSA/tree/master/1920-build-array-from-permutation) |
 | [3024-type-of-triangle](https://github.com/anilmarathe/DSA/tree/master/3024-type-of-triangle) |
 ## Hash Table
 |  |
@@ -127,6 +128,7 @@
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/anilmarathe/DSA/tree/master/0258-add-digits) |
+| [1920-build-array-from-permutation](https://github.com/anilmarathe/DSA/tree/master/1920-build-array-from-permutation) |
 ## Number Theory
 |  |
 | ------- |
