@@ -1,23 +1,28 @@
 class Solution {
     public void merge(int[] arr1, int m, int[] arr2, int n) {
-        int i = m-1 ;  // 2 
-        int j = n-1 ;  // 2 
-        int k = ( m + n ) - 1 ;  // 5 
+       int arr[] = new int[m+n];
 
-        while(i>=0 && j>=0 ){
-            if(arr1[i]>arr2[j]){
-                arr1[k] = arr1[i];
-                i--;
-            }else{
-                arr1[k] = arr2[j];
-                j--;
-            }
-            k--;
-        } 
-        while(j>=0){
-            arr1[k] = arr2[j];
-            j--;
-            k--;
+       int left = 0 ; 
+       int right = 0 ; 
+
+       for(int i=0 ; i<arr.length ; i++){
+        if(left == m){
+            arr[i]=arr2[right];
+            right++;
+        }else if(right == n){
+            arr[i] = arr1[left];
+            left++;
+        }else if(arr1[left]<=arr2[right]){
+            arr[i]=arr1[left];
+            left++;
+        }else{
+            arr[i]=arr2[right];
+            right++;
+        }
+       }
+
+        for(int i = 0; i < m+n; i++){
+            arr1[i] = arr[i];
         }
     }
 }
