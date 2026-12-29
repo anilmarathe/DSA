@@ -29,6 +29,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/anilmarathe/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/anilmarathe/DSA/tree/master/1051-height-checker) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/anilmarathe/DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/anilmarathe/DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1470-shuffle-the-array](https://github.com/anilmarathe/DSA/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/anilmarathe/DSA/tree/master/1480-running-sum-of-1d-array) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/anilmarathe/DSA/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
@@ -45,6 +46,7 @@
 | [0268-missing-number](https://github.com/anilmarathe/DSA/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/anilmarathe/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0560-subarray-sum-equals-k](https://github.com/anilmarathe/DSA/tree/master/0560-subarray-sum-equals-k) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/anilmarathe/DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/anilmarathe/DSA/tree/master/1512-number-of-good-pairs) |
 ## Math
 |  |
@@ -106,6 +108,7 @@
 | [0414-third-maximum-number](https://github.com/anilmarathe/DSA/tree/master/0414-third-maximum-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/anilmarathe/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/anilmarathe/DSA/tree/master/1051-height-checker) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/anilmarathe/DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/anilmarathe/DSA/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [3024-type-of-triangle](https://github.com/anilmarathe/DSA/tree/master/3024-type-of-triangle) |
 ## Counting
@@ -154,6 +157,7 @@
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/anilmarathe/DSA/tree/master/1051-height-checker) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/anilmarathe/DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Bubble Sort
 |  |
 | ------- |
